@@ -23,10 +23,7 @@
   <img src="https://streak-stats.demolab.com/?user=baksh07&theme=nightowl&hide_border=true&cache_seconds=86400" alt="baksh07's GitHub Streak" />
 </p>
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=baksh07&theme=github-dark&mode=dark" alt="baksh07's GitHub Stats" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=baksh07&theme=github-dark&mode=dark" alt="baksh07's Activity Graph" />
+  <img src="https://ghchart.rshah.org/baksh07" alt="baksh07's contribution chart" width="100%" />
 </p>
 
 ## 🛠️ Languages & Tools
@@ -71,5 +68,3 @@
   <a href="https://baksh07.github.io" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/chrome/chrome-original.svg" alt="Portfolio" width="40" height="40" style="margin: 0 8px;"/></a>
 </p>
 <p align="center"><a href="https://baksh07.github.io">baksh07.github.io</a> · <a href="https://www.linkedin.com/in/allabakash-g">linkedin.com/in/allabakash-g</a></p>
-
-<p align="center"><sub>Layout based on the <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> (GitSkins)</sub></p>
